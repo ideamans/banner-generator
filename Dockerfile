@@ -1,4 +1,9 @@
-FROM node:22.23.4
+FROM node:22.23.5
+
+# 土台のイメージが作られた後に出た Debian のセキュリティ修正も取り込む
+RUN apt-get update \
+    && apt-get upgrade -y \
+    && rm -rf /var/lib/apt/lists/*
 
 ADD . /app
 WORKDIR /app

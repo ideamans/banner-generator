@@ -50,7 +50,7 @@ npm run adhoc
 ### アーキテクチャと技術スタック
 
 **主要技術:**
-- Node.js 22.20+ (ES modules。Dockerは `node:22.23.4`)
+- Node.js 22.20+ (ES modules。Dockerは `node:22.23.5`)
 - TypeScript 6.0 (`module`/`moduleResolution` は `nodenext`、`strict: false`)
   - TypeScript 7 は typescript-eslint が未対応のため 6.0 系に固定
 - Fastify 5 (高速HTTPサーバー)
@@ -81,7 +81,7 @@ npm run adhoc
 `resolutions` の `**/<親>/glob`（^14.0.2）と `**/<親>/minimatch`（^11.0.1）は、最新の ava / nyc / rimraf / eslint /
 typescript-eslint / typedoc がまだ脆弱な版（moderate）を引くための引き上げ。開発用だけで、上流が上げたら外してよい。
 `tsconfig.tsbuildinfo` が残ったまま `dist/` を消すと tsc が何も出力せずテストが `ERR_MODULE_NOT_FOUND` になる（両方消す）。
-CI: `test.yml`（PR。Node 22.23.4 / 26 と docker build・コンテナでの生成）、`publish.yml`（main で Docker Hub へ。タグは version なので変更ごとに上げる）。
+CI: `test.yml`（PR。Node 22.23.5 / 26 と docker build・コンテナでの生成）、`publish.yml`（main で Docker Hub へ。タグは version なので変更ごとに上げる）。
 
 **テキストレイアウトロジック:**
 - `placeOneSvgText()` - 1行: 中央配置
