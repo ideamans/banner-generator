@@ -1,6 +1,6 @@
 {
   "name": "ideamans-banner-generator",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Generator web server of banners like OGP images.",
   "type": "module",
   "main": "dist/index.js",
